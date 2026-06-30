@@ -1,6 +1,6 @@
 {
   "name": "claude-pr-comments",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Exhaustive PR comment collector for Claude Code. Pulls every comment surface with full pagination, verifies against current code, drafts fixes.",
   "bin": {
     "claude-pr-comments": "bin/install.js"
