@@ -1,0 +1,28 @@
+{
+  "name": "claude-pr-comments",
+  "version": "1.0.0",
+  "description": "Exhaustive PR comment collector for Claude Code. Pulls every comment surface with full pagination, verifies against current code, drafts fixes.",
+  "bin": {
+    "claude-pr-comments": "bin/install.js"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "pull-request",
+    "pr-comments",
+    "code-review",
+    "github",
+    "skill"
+  ],
+  "author": "Daniel Fatunmbi",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/danolez1/claude-pr-comments.git"
+  },
+  "files": [
+    "bin/",
+    "skills/",
+    "commands/"
+  ]
+}
